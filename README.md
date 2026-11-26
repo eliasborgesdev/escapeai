@@ -1,3 +1,14 @@
-# EscapeAI
+# ESCAPE AI
 
-Projeto de escape room desenvolvido para um workshop de Unity 6.5.
+Projeto criado para o Workshop **ESCAPE AI**, no **CIESA**, nos dias 26 e 27 de novembro!
+
+# ARQUIVOS
+Aqui estão links de sites e arquivos específicos que eu recomendo os estudantes baixarem no dia, para acelerar e ajudar no desenvolvimento do nosso projeto.
+
+**ITCH.IO:** https://itch.io/
+- https://kaylousberg.itch.io/prototype-bits
+- https://leakyfingers.itch.io/retro-3d-shader-pack-for-unity
+- https://datagoblin.itch.io/monogram
+
+**ASSET STORE:** https://assetstore.unity.com/
+- https://assetstore.unity.com/packages/2d/textures-materials/sky/worldskies-free-skybox-pack-86517
