@@ -13,6 +13,7 @@ Você irá aprender a criar um jogo chamado **Escape AI**. Nesse jogo, o jogador
 - 📦 Modelos 3D: https://kaylousberg.itch.io/prototype-bits
 - 👤 Shader: https://leakyfingers.itch.io/retro-3d-shader-pack-for-unity
 - 🔤 Fonte: https://datagoblin.itch.io/monogram
+- 🔊 Áudio: https://ci.itch.io/400-sounds-pack
 
 **🟢 ASSET STORE:** https://assetstore.unity.com/
 - 🖼️ Skybox: https://assetstore.unity.com/packages/2d/textures-materials/sky/worldskies-free-skybox-pack-86517
